@@ -8,9 +8,10 @@
 - Refactor replace templates (some loops and not recursive in path for example).
 - Editor ACE as external (Gem for example).
 - Create gemspec with version (Remove from application => version).
-- Translate fields in languages.
+- Fix searcher without case sensitive.
 
 Done
 ==============
 - Fix heroku config.
 - Fix heroku readme push instructions.
+- Translate fields in languages.
