@@ -10,6 +10,7 @@
 - Create gemspec with version (Remove from application => version).
 - Fix searcher without case sensitive.
 - Get default locale from browser and if nil get default locale app.
+- Language add field default.
 
 Done
 ==============
