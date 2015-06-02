@@ -1,3 +1,8 @@
+- Add locale to admin user.
+- Default language, if not exist translation show this.
+- When updates tax, update prices all products related.
+- Products auctions.
+- Hide languages or show button.
 - Docker images.
 - Docker vagrant config.
 - Add image in category.
