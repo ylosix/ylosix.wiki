@@ -1,3 +1,7 @@
+https://ylos-hispania.atlassian.net/secure/RapidBoard.jspa?rapidView=1&view=planning.nodetail&versions=visible
+
+Deprecated
+==============
 - Default english language, if not exist translation show this.
 - When updates tax, update prices all products related.
 - Products auctions.
